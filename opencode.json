@@ -1,0 +1,8 @@
+{
+  "mcp": {
+    "weather-mcp": {
+      "type": "local",
+      "command": ["tsx", "./src/mcp.ts"]
+    }
+  }
+}
